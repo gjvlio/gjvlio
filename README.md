@@ -2,19 +2,24 @@
 
 <!-- Minimalist Monochrome Typing Header -->
 <a href="https://github.com/gjvlio">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=E6EDF3&center=true&vCenter=true&width=640&lines=Geuel+John+Rivera+%2F%2F+elc0re!;CS+Grad+%C2%B7+AI+%26+Full-Stack+Developer;Multimodal+Deepfake+Forensics+%C2%B7+Web+Systems" alt="Typing Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=E6EDF3&center=true&vCenter=true&width=680&lines=Geuel+John+Rivera+%2F%2F+elc0re!;AI+%2F+ML+%C2%B7+Computer+Vision+%C2%B7+Full-Stack+Web;Programming+Language+Design+%C2%B7+Systems+Builder" alt="Typing Header" />
 </a>
 
 <p>
-  <sub>Polytechnic University of the Philippines — BS Computer Science · Building AI systems & clean web applications</sub>
+  <sub>BS Computer Science — Polytechnic University of the Philippines · Building AI/ML systems, custom languages, computer vision pipelines & web apps</sub>
 </p>
 
+<!-- Live Profile Metrics (Visits, Followers, Stars) -->
 <p>
-  <a href="https://github.com/gjvlio/DeepSentinel_public">
-    <img src="https://img.shields.io/badge/Thesis-DeepSentinel-18181b?style=flat-square&logo=pytorch&logoColor=white" alt="DeepSentinel" />
+  <img src="https://komarev.com/ghpvc/?username=gjvlio&label=PROFILE+VIEWS&color=18181b&style=flat-square" alt="Profile Views" />
+  <a href="https://github.com/gjvlio?tab=followers">
+    <img src="https://img.shields.io/github/followers/gjvlio?label=FOLLOWERS&color=18181b&labelColor=0d1117&style=flat-square" alt="Followers" />
   </a>
   <a href="https://github.com/gjvlio?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-gjvlio-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/github/stars/gjvlio?affiliations=OWNER&label=STARS&color=18181b&labelColor=0d1117&style=flat-square" alt="Total Stars" />
+  </a>
+  <a href="https://github.com/gjvlio/gjvlio/issues/new?title=Say+Hi!&body=Hey+Geuel!+Dropped+by+your+GitHub+profile.">
+    <img src="https://img.shields.io/badge/INTERACT-LEAVE+A+NOTE-e6edf3?style=flat-square&labelColor=18181b" alt="Leave a Note" />
   </a>
 </p>
 
@@ -22,65 +27,80 @@
 
 ---
 
-### `01 / contribution pong`
+### `01 / contribution pac-man`
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/contrib-pong-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./dist/contrib-pong-light.svg" />
-    <img alt="GitHub Contribution Pong (GJVLIO vs BOT)" src="./dist/contrib-pong-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gjvlio/gjvlio/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gjvlio/gjvlio/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/gjvlio/gjvlio/output/pacman-contribution-graph-dark.svg" />
   </picture>
 </div>
 
 ---
 
-### `02 / tech stack`
-
-<div align="center">
-
-| Domain | Stack |
-| :--- | :--- |
-| **AI & Machine Learning** | `Python` · `PyTorch` · `Hugging Face` · `Wav2Vec 2.0` · `BERT` · `ViT` · `OpenCV` · `Scikit-learn` · `Pandas` · `NumPy` |
-| **Frontend & UI** | `TypeScript` · `JavaScript` · `React` · `Next.js` · `Tailwind CSS` · `HTML5` · `CSS3` · `Figma` |
-| **Backend & Systems** | `Laravel` · `PHP (Blade)` · `FastAPI` · `Node.js` · `Java` · `MySQL` |
-| **Dev & Deployment** | `Git` · `GitHub Actions` · `Docker` · `Linux` · `Vercel` · `VS Code` |
-
-<br />
-
-<img src="https://skillicons.dev/icons?i=py,pytorch,ts,js,react,nextjs,tailwind,laravel,php,fastapi,nodejs,java,mysql,git,docker,vercel,figma&theme=dark&perline=9" alt="Tech Stack Icons" />
-
-</div>
-
----
-
-### `03 / featured work`
+### `02 / selected works` <sub>(click to expand)</sub>
 
 <details open>
-<summary><b>DeepSentinel</b> — Multimodal Deepfake Detection via Bilinear Pooling & Emotion Mismatch <code>Thesis</code></summary>
+<summary><b>Setra</b> — Custom Programming Language Design & Implementation <code>Language Design · Compilers</code></summary>
 <br />
 
-- Tri-modal forensic architecture combining **Wav2Vec 2.0**, **Whisper + BERT**, and **ViT-Base + Temporal GRU** with **Compact Bilinear Pooling** and an auxiliary **Sarcasm Safeguard**.
-- Achieves **0.8749 ROC-AUC** (`79.71%` accuracy) on FakeAVCeleb (`N = 700`), outperforming ACE-Net by `+0.2332` AUC (`p < 0.0001`), with **97.10%** detection on compound `FSGAN-Wav2Lip` attacks.
-- Showcase & verified results → **[gjvlio/DeepSentinel_public](https://github.com/gjvlio/DeepSentinel_public)**
+- Designed and built **Setra**, a custom programming language exploring syntax design, lexing/parsing, and execution semantics from first principles.
 
 </details>
 
 <details>
-<summary><b>E-Tala Enrollment System</b> — School Enrollment & Academic Records Platform <code>Laravel · Blade</code></summary>
+<summary><b>Snake-Lenders</b> — AI / Machine Learning Project <code>AI · ML</code></summary>
 <br />
 
-- Full-stack web platform for managing student enrollment and academic records.
+- Applied machine learning and intelligent decision modeling for **Snake-Lenders**, combining algorithmic modeling with data-driven evaluation.
+
+</details>
+
+<details>
+<summary><b>DeepSentinel</b> — Multimodal Deepfake Forensics & Computer Vision <code>PyTorch · CV · Audio · NLP</code></summary>
+<br />
+
+- Tri-modal deepfake detection framework combining **Wav2Vec 2.0**, **Whisper + BERT**, and **ViT-Base + Temporal GRU** with **Compact Bilinear Pooling** and emotion mismatch modeling (`0.8749 ROC-AUC` on FakeAVCeleb, `97.10%` on compound attacks).
+- Public showcase → **[gjvlio/DeepSentinel_public](https://github.com/gjvlio/DeepSentinel_public)**
+
+</details>
+
+<details>
+<summary><b>E-Tala Enrollment System</b> — Full-Stack Academic & Enrollment Platform <code>Laravel · Blade · SQL</code></summary>
+<br />
+
+- Production-oriented school enrollment and academic records management system built with Laravel and Blade.
 - Repository → **[gjvlio/E-Tala-Enrollment-System](https://github.com/gjvlio/E-Tala-Enrollment-System)**
 
 </details>
 
 <details>
-<summary><b>elc0re_site & Web Systems</b> — Interactive TypeScript & JavaScript Applications <code>TS · JS</code></summary>
+<summary><b>Web Applications & Creative Builds</b> — TypeScript, JavaScript & Java Systems <code>Full-Stack · UI/UX</code></summary>
 <br />
 
-- Collection of web applications and admin dashboards including **[elcore_site](https://github.com/gjvlio/elcore_site)**, **[lexweb_admin](https://github.com/gjvlio/lexweb_admin)**, **[lexmeet-g5](https://github.com/gjvlio/lexmeet-g5)**, and **[moviebox](https://github.com/gjvlio/moviebox)**.
+- Full-stack web apps, admin panels, and desktop tools including **[elcore_site](https://github.com/gjvlio/elcore_site)**, **[lexweb_admin](https://github.com/gjvlio/lexweb_admin)**, **[lexmeet-g5](https://github.com/gjvlio/lexmeet-g5)**, **[moviebox](https://github.com/gjvlio/moviebox)**, and **[pompoms-corner](https://github.com/gjvlio/pompoms-corner)**.
 
 </details>
+
+---
+
+### `03 / tech stack`
+
+<div align="center">
+
+| Domain | Technologies |
+| :--- | :--- |
+| **AI / ML & Computer Vision** | `Python` · `PyTorch` · `Hugging Face` · `OpenCV` · `Scikit-learn` · `Pandas` · `NumPy` |
+| **Languages & Compilers** | `Python` · `TypeScript` · `JavaScript` · `Java` · `PHP` · `SQL` · `Custom DSLs (Setra)` |
+| **Web & Full-Stack** | `React` · `Next.js` · `Laravel` · `Blade` · `FastAPI` · `Node.js` · `Tailwind CSS` |
+| **Tools & Infrastructure** | `Git` · `GitHub Actions` · `Docker` · `Linux` · `Vercel` · `Figma` |
+
+<br />
+
+<img src="https://skillicons.dev/icons?i=py,pytorch,opencv,ts,js,react,nextjs,tailwind,laravel,php,fastapi,nodejs,java,mysql,git,docker,vercel,figma&theme=dark&perline=9" alt="Tech Stack Icons" />
+
+</div>
 
 ---
 
@@ -93,4 +113,13 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=gjvlio&hide_border=true&background=0d1117&ring=e6edf3&fire=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=6e7681" alt="GitHub Streak" />
+</div>
+
+---
+
+<div align="center">
+  <sub>
+    Want to say hi or test an interactive action?
+    <a href="https://github.com/gjvlio/gjvlio/issues/new?title=Say+Hi!&body=Hey+Geuel!+Dropped+by+your+GitHub+profile.">Leave a note in the Guestbook →</a>
+  </sub>
 </div>
