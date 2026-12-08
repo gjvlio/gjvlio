@@ -42,18 +42,20 @@
 ### `02 / selected works` <sub>(click to expand)</sub>
 
 <details open>
-<summary><b>Setra</b> — Custom Programming Language Design & Implementation <code>Language Design · Compilers</code></summary>
+<summary><b>Setra</b> — Domain-Specific Programming Language for Discrete Mathematics <code>DSL · Parser · Semantics</code></summary>
 <br />
 
-- Designed and built **Setra**, a custom programming language exploring syntax design, lexing/parsing, and execution semantics from first principles.
+- Domain-specific programming language (DSL) designed for discrete mathematical computation across **sets, relations, graphs (`BFS`/`DFS`), and combinatorial logic**.
+- Combines Python-inspired readable keywords (`union`, `intersect`, `subseteq`, `powerset`) with a strong, static Java-inspired type system and immutable core data structures.
 
 </details>
 
 <details>
-<summary><b>Snake-Lenders</b> — AI / Machine Learning Project <code>AI · ML</code></summary>
+<summary><b>Snakes & Lenders</b> — Strategic AI Board Game with Economy Sabotage <code>Python · Pygame · Web · Docker</code></summary>
 <br />
 
-- Applied machine learning and intelligent decision modeling for **Snake-Lenders**, combining algorithmic modeling with data-driven evaluation.
+- Strategic twist on Snakes & Ladders featuring a **resource-management economy** where players earn points and buy snakes to trap and rob opponents, backed by **two AI difficulty levels** and a Dockerized web + Pygame interface.
+- Top contributor (`26` commits) → **[gjvlio/snake-lenders](https://github.com/gjvlio/snake-lenders)**
 
 </details>
 
