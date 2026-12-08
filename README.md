@@ -11,16 +11,10 @@
 
 <!-- Live Profile Metrics (Visits, Followers, Stars) -->
 <p>
-  <img src="https://komarev.com/ghpvc/?username=gjvlio&label=PROFILE+VIEWS&color=18181b&style=flat-square" alt="Profile Views" />
-  <a href="https://github.com/gjvlio?tab=followers">
-    <img src="https://img.shields.io/github/followers/gjvlio?label=FOLLOWERS&color=18181b&labelColor=0d1117&style=flat-square" alt="Followers" />
-  </a>
-  <a href="https://github.com/gjvlio?tab=repositories">
-    <img src="https://img.shields.io/github/stars/gjvlio?affiliations=OWNER&label=STARS&color=18181b&labelColor=0d1117&style=flat-square" alt="Total Stars" />
-  </a>
-  <a href="https://github.com/gjvlio/gjvlio/issues/new?title=Say+Hi!&body=Hey+Geuel!+Dropped+by+your+GitHub+profile.">
-    <img src="https://img.shields.io/badge/INTERACT-LEAVE+A+NOTE-e6edf3?style=flat-square&labelColor=18181b" alt="Leave a Note" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=gjvlio&label=VIEWS&color=30363d&style=flat-square" alt="Profile Views" />&nbsp;
+  <a href="https://github.com/gjvlio?tab=followers"><img src="https://img.shields.io/github/followers/gjvlio?label=FOLLOWERS&color=30363d&labelColor=21262d&style=flat-square" alt="Followers" /></a>&nbsp;
+  <a href="https://github.com/gjvlio?tab=repositories"><img src="https://img.shields.io/github/stars/gjvlio?affiliations=OWNER&label=STARS&color=30363d&labelColor=21262d&style=flat-square" alt="Total Stars" /></a>&nbsp;
+  <a href="https://github.com/gjvlio/gjvlio/issues/new?title=Say+Hi!&body=Hey+Geuel!+Dropped+by+your+GitHub+profile."><img src="https://img.shields.io/badge/GUESTBOOK-LEAVE%20A%20NOTE-e6edf3?style=flat-square&labelColor=21262d" alt="Leave a Note" /></a>
 </p>
 
 </div>
@@ -118,8 +112,7 @@
 ### `04 / github telemetry`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gjvlio&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=e6edf3&ring_color=e6edf3" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gjvlio&layout=compact&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/gjvlio/gjvlio/output/telemetry.svg" alt="GitHub Telemetry" />
 </div>
 
 <div align="center">
