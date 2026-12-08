@@ -69,6 +69,15 @@
 </details>
 
 <details>
+<summary><b>ChainGate</b> — Passwordless OAuth 2.0 & Blockchain Authentication Middleware <code>TS · JS · SIWE · AI Security</code></summary>
+<br />
+
+- Passwordless **OAuth 2.0 authorization middleware** powered by **Sign-In with Ethereum (SIWE)** wallet signatures, an **AI-driven threat/bot detection engine**, and a real-time developer analytics dashboard (`Node.js`, `TypeScript`, `Redis`, `Supabase`, `pnpm`).
+- Repository → **[gjvlio/ChainGate](https://github.com/gjvlio/ChainGate)**
+
+</details>
+
+<details>
 <summary><b>E-Tala Enrollment System</b> — Full-Stack Academic & Enrollment Platform <code>Laravel · Blade · SQL</code></summary>
 <br />
 
@@ -95,7 +104,7 @@
 | :--- | :--- |
 | **AI / ML & Computer Vision** | `Python` · `PyTorch` · `Hugging Face` · `OpenCV` · `Scikit-learn` · `Pandas` · `NumPy` |
 | **Languages & Compilers** | `Python` · `TypeScript` · `JavaScript` · `Java` · `PHP` · `SQL` · `Custom DSLs (Setra)` |
-| **Web & Full-Stack** | `React` · `Next.js` · `Laravel` · `Blade` · `FastAPI` · `Node.js` · `Tailwind CSS` |
+| **Web & Full-Stack** | `React` · `Next.js` · `Laravel` · `Blade` · `FastAPI` · `Node.js` · `Tailwind CSS` · `Supabase` · `Redis` |
 | **Tools & Infrastructure** | `Git` · `GitHub Actions` · `Docker` · `Linux` · `Vercel` · `Figma` |
 
 <br />
