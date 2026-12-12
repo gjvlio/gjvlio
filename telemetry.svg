@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" role="img" aria-label="GitHub Telemetry">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  </style>
+
+  <!-- Left Card: GitHub Stats -->
+  <rect x="0.5" y="0.5" width="410" height="155" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <text x="22" y="30" font-size="11.5" font-weight="700" fill="#e6edf3" letter-spacing="1.4">GITHUB STATS</text>
+  <line x1="22" y1="40" x2="388" y2="40" stroke="#21262d" stroke-width="1" />
+
+  <text x="22" y="66" font-size="11.5" fill="#8b949e">Contributions (1Y)</text>
+  <text x="388" y="66" font-size="12" font-weight="700" fill="#f0f6fc" text-anchor="end">1,761</text>
+
+  <text x="22" y="90" font-size="11.5" fill="#8b949e">Public Repositories</text>
+  <text x="388" y="90" font-size="12" font-weight="700" fill="#f0f6fc" text-anchor="end">15</text>
+
+  <text x="22" y="114" font-size="11.5" fill="#8b949e">Total Stars Earned</text>
+  <text x="388" y="114" font-size="12" font-weight="700" fill="#f0f6fc" text-anchor="end">1</text>
+
+  <text x="22" y="138" font-size="11.5" fill="#8b949e">Followers</text>
+  <text x="388" y="138" font-size="12" font-weight="700" fill="#f0f6fc" text-anchor="end">15</text>
+
+  <!-- Right Card: Top Languages -->
+  <rect x="426.5" y="0.5" width="413" height="155" rx="10" fill="#0d1117" stroke="#21262d" stroke-width="1" />
+  <text x="448" y="30" font-size="11.5" font-weight="700" fill="#e6edf3" letter-spacing="1.4">TOP LANGUAGES</text>
+  <line x1="448" y1="40" x2="810" y2="40" stroke="#21262d" stroke-width="1" />
+
+  <clipPath id="bar-clip"><rect x="448.0" y="56.0" width="362.0" height="10.0" rx="4" /></clipPath>
+  <g clip-path="url(#bar-clip)">
+    <rect x="448.0" y="56.0" width="362.0" height="10.0" fill="#161b22" />
+  <rect x="448.0" y="56.0" width="193.8" height="10.0" fill="#f0f6fc" />
+  <rect x="641.8" y="56.0" width="60.2" height="10.0" fill="#adb5bd" />
+  <rect x="702.0" y="56.0" width="41.5" height="10.0" fill="#8b949e" />
+  <rect x="743.5" y="56.0" width="21.6" height="10.0" fill="#6e7681" />
+  <rect x="765.0" y="56.0" width="18.5" height="10.0" fill="#484f58" />
+  </g>
+
+  <rect x="448" y="80" width="8" height="8" rx="2" fill="#f0f6fc" />  <text x="462" y="88" font-size="11" fill="#e6edf3">JavaScript</text>  <text x="613" y="88" font-size="11" fill="#8b949e" text-anchor="end">53.5%</text>
+  <rect x="633" y="80" width="8" height="8" rx="2" fill="#adb5bd" />  <text x="647" y="88" font-size="11" fill="#e6edf3">Blade</text>  <text x="798" y="88" font-size="11" fill="#8b949e" text-anchor="end">16.6%</text>
+  <rect x="448" y="100" width="8" height="8" rx="2" fill="#8b949e" />  <text x="462" y="108" font-size="11" fill="#e6edf3">PHP</text>  <text x="613" y="108" font-size="11" fill="#8b949e" text-anchor="end">11.5%</text>
+  <rect x="633" y="100" width="8" height="8" rx="2" fill="#6e7681" />  <text x="647" y="108" font-size="11" fill="#e6edf3">TypeScript</text>  <text x="798" y="108" font-size="11" fill="#8b949e" text-anchor="end">6.0%</text>
+  <rect x="448" y="120" width="8" height="8" rx="2" fill="#484f58" />  <text x="462" y="128" font-size="11" fill="#e6edf3">CSS</text>  <text x="613" y="128" font-size="11" fill="#8b949e" text-anchor="end">5.1%</text>
+</svg>
